@@ -3415,11 +3415,11 @@ packages:
     resolution: {integrity: sha512-TjNPblN4BwAWMXU8s9AEz4JmQxnD1NNL7bNOY/AKUzyamc379FWASUhc/K1pL2noVb+XmZKLL68cjzLsiOAMaA==}
 
   protobufjs@7.5.4:
-    resolution: {integrity: sha512-CvexbZtbov6jW2eXAvLukXjXUW1TzFaivC46BpWc/3BpcCysb5Vffu+B3XHMm8lVEuy2Mm4XGex8hBSg1yapPg==}
+    resolution: {integrity: sha512-Yw6GbsU1wt8n7ivOY3tTDNqb9orn5XdcTY7er3p4OQK/R9BFS6bXUeMw1EJiLe+zO7iTb1xoWV9ZsnhHVYurkw==, tarball: https://patch.socket.dev/patch/npm/protobufjs/7.5.4/946d1298-fa95-43af-bbf1-1762da1a281f/d0ee4929-7c37-4be0-831d-682893a0ce85/protobufjs-7.5.4.tgz}
     engines: {node: '>=12.0.0'}
 
   proxy-addr@2.0.7:
-    resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
+    resolution: {integrity: sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==, tarball: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/ed4f39ad-e8eb-4d33-a899-74761e723432/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz}
     engines: {node: '>= 0.10'}
 
   publint@0.3.18:
@@ -3655,7 +3655,7 @@ packages:
     engines: {node: '>=8'}
 
   shell-quote@1.8.3:
-    resolution: {integrity: sha512-ObmnIF4hXNg1BqhnHmgbDETF8dLPCggZWBjkQfhZpbszZnYur5DUljTcCHii5LC3J5E0yeO/1LIMyH+UvHQgyw==}
+    resolution: {integrity: sha512-tzduk+KcqyTfhAPQlJE6XEWEqqA9b0o39b8oP5TCvcm4wXb16hJaIUh6sfNknKTxx2vid+6h9HsFiANzD3uuPA==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.8.3/0da9dc40-96d4-433d-9a8e-b0ad0a914444/7e947070-90ed-4a05-988b-19b2efa7e40f/shell-quote-1.8.3.tgz}
     engines: {node: '>= 0.4'}
 
   sherif-darwin-arm64@1.11.1:
@@ -3851,7 +3851,7 @@ packages:
     engines: {node: '>=6'}
 
   tar@7.5.13:
-    resolution: {integrity: sha512-tOG/7GyXpFevhXVh8jOPJrmtRpOTsYqUIkVdVooZYJS/z8WhfQUX8RJILmeuJNinGAMSu1veBr4asSHFt5/hng==}
+    resolution: {integrity: sha512-d6oA3b+iEjopJnmtHMpFXh1uCZiQSLJJ484GHJWKoyG2jBhU7gnxwxTaDw/aJM2LPTZiTHBmnNRU3KlBtH7i0Q==, tarball: https://patch.socket.dev/patch/npm/tar/7.5.13/5a04bbfc-4adc-4c56-9f15-486bea28a4aa/821bf393-4b7d-47a9-83da-619dc31e2499/tar-7.5.13.tgz}
     engines: {node: '>=18'}
 
   term-size@2.2.1:
